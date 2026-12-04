@@ -239,6 +239,7 @@ int countNull(struct node *root)
         struct node *curr = deqeue();
 
         /* condition for an internal nodes is if it has atleast one child. */
+        /* if it has both left and right nodes still it is internal node */
         if (curr->left != NULL || curr->right != NULL)
         {
 

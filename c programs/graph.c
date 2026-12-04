@@ -9,6 +9,42 @@ int queue[400];
 int front = -1;
 int rear = -1;
 
+int st[40];
+int top = -1;
+
+void push(int val)
+{
+    if (top == 40)
+    {
+
+        printf("stack is full");
+        return;
+    }
+    st[++top] = val;
+}
+
+int pop()
+{
+    if (top == -1)
+    {
+
+        printf("stack is empty");
+        return -1;
+    }
+
+    return st[top--];
+}
+
+int isVacant()
+{
+    if (top == -1)
+    {
+        return 1;
+    }
+
+    return 0;
+}
+
 void peek()
 {
     if (front == -1)
@@ -140,4 +176,28 @@ void main()
     printf("\n");
     visited[0] = 1;
     dfsTraversal(0);
+
+    printf("iterative dfs : ");
+
+    for (int i = 0; i < 7; i++)
+    {
+        visited[i] = 0;
+    }
+
+    visited[0] = 1;
+    push(0);
+
+    while (!isVacant())
+    {
+        int curr = pop();
+        printf("%d->", curr);
+        for (int j = 0; j < 7; j++)
+        {
+            if (graph[curr][j] == 1 && visited[j] == 0)
+            {
+                push(j);
+                visited[j] = 1;
+            }
+        }
+    }
 }
