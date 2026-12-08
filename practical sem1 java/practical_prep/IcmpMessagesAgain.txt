@@ -1,0 +1,4 @@
+Destination Unreachable : sent when packet cannot reach its destination
+source quench : asking sender to slow down transmission rate due to congestion. now depreccated
+time exceeded : sent when packets ttl becomes zero
+parameter problem : sent when an error is found in the ip header

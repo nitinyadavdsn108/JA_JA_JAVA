@@ -27,16 +27,22 @@ class icmpMessage {
 public class icmp {
 
     public static void main(String[] args) {
-       Scanner sc = new Scanner("System.in");
-       File f = new File("IcmpMessagesAgain.txt");
-       f.createNewFile();
-       
-       try{
-        FileWriter wrt = new FileWriter("IcmpMessagesAgain.txt");
-        wrt.close();
-       }
-       catch(IOException e){
-        System.out.println(e);
-       }
+        Scanner sc = new Scanner(System.in);
+        File f = new File("IcmpMessagesAgain.txt");
+
+        try {
+            f.createNewFile();
+            FileWriter wrt = new FileWriter("IcmpMessagesAgain.txt");
+
+            for (int i = 0; i < 4; i++) {
+                wrt.write(sc.nextLine());
+                wrt.write("\n");
+            }
+
+            wrt.close();
+
+        } catch (IOException e) {
+            System.out.println(e);
+        }
     }
 }
