@@ -12,6 +12,7 @@ public class q4 {
 
 class Polynomial {
 
+    /* arr will point to cofs array */
     int[] arr;
     String ans = "";
 

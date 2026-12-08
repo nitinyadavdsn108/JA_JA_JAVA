@@ -1,0 +1,78 @@
+Roll no : 210
+Name : Meera
+Total : 485
+Percentage :97.0
+Grade :A
+------------------------
+Roll no : 202
+Name : Priya
+Total : 465
+Percentage :93.0
+Grade :A
+------------------------
+Roll no : 207
+Name : Vikram
+Total : 456
+Percentage :91.0
+Grade :A
+------------------------
+Roll no : 204
+Name : Sneha
+Total : 440
+Percentage :88.0
+Grade :B
+------------------------
+Roll no : 101
+Name : Nitin
+Total : 433
+Percentage :86.0
+Grade :B
+------------------------
+Roll no : 201
+Name : Arjun
+Total : 424
+Percentage :84.0
+Grade :B
+------------------------
+Roll no : 206
+Name : Neha
+Total : 413
+Percentage :82.0
+Grade :B
+------------------------
+Roll no : 209
+Name : Aman
+Total : 376
+Percentage :75.0
+Grade :B
+------------------------
+Roll no : 102
+Name : Rahul
+Total : 375
+Percentage :75.0
+Grade :B
+------------------------
+Roll no : 203
+Name : Karan
+Total : 350
+Percentage :70.0
+Grade :C
+------------------------
+Roll no : 208
+Name : Anjali
+Total : 302
+Percentage :60.0
+Grade :C
+------------------------
+Roll no : 103
+Name : Aman
+Total : 275
+Percentage :55.0
+Grade :D
+------------------------
+Roll no : 205
+Name : Rohan
+Total : 250
+Percentage :50.0
+Grade :D
+------------------------
